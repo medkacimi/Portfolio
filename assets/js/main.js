@@ -86,9 +86,9 @@ if (skillsSection) skillsObserver.observe(skillsSection);
 // ---- Typed.js ----
 new Typed("#typed-description", {
     strings: [
-        "À la recherche d'une alternance Consultant IT / Data",
+        "En alternance chez CARBILLY SA",
         "Développeur BI &amp; Power BI",
-        "Étudiant M1 S2IN · IAE Savoie Mont Blanc",
+        "Étudiant M2 S2IN · IAE Savoie Mont Blanc",
         "Python · SQL · Dash · Power BI",
     ],
     typeSpeed: 55,
