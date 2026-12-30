@@ -1,16 +1,18 @@
 # KACIMI Mohamed — Portfolio
 
-![Version](https://img.shields.io/badge/version-2.0.0-6c63ff?style=flat-square)
+![Version](https://img.shields.io/badge/version-3.0-6c63ff?style=flat-square)
 ![Status](https://img.shields.io/badge/status-live-00d4aa?style=flat-square)
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-yellow?style=flat-square)
 
-A modern, sleek personal portfolio built with pure HTML, CSS, and JavaScript — no frameworks, no dependencies, just clean hand-crafted code.
+My personal portfolio, in plain HTML, CSS and JavaScript. No framework and no build step. Typed.js, EmailJS, Font Awesome and Google Fonts are loaded from CDNs.
 
 ---
 
 ## Live Preview
 
-Open `index.html` in any modern browser. No build step, no server required.
+https://medkacimi.github.io/Portfolio/
+
+To run it locally, open `index.html` in a browser. An internet connection is needed for the CDN files.
 
 ---
 
@@ -26,7 +28,7 @@ Open `index.html` in any modern browser. No build step, no server required.
 | Typed effect | Typed.js 2.1                                     |
 | Email        | EmailJS                                          |
 
-> Bootstrap has been fully removed. All UI components are hand-built.
+> Bootstrap is no longer used.
 
 ---
 
@@ -35,7 +37,7 @@ Open `index.html` in any modern browser. No build step, no server required.
 ```
 Portfolio/
 ├── index.html                  # Main entry point
-├── README.md
+├── Readme.md
 └── assets/
     ├── css/
     │   └── style.css           # All styles (CSS variables, layout, animations)
@@ -52,8 +54,7 @@ Portfolio/
 
 ## Features
 
-- **Custom animated cursor** — smooth ring cursor with hover scaling (desktop)
-- **Hero section** — animated glow blobs, grid overlay, staggered load-in animations
+- **Hero section** — soft radial gradient background, staggered load-in animations
 - **Typed.js integration** — cycling role descriptions with custom cursor character
 - **Scroll reveal** — IntersectionObserver-powered fade-in on scroll
 - **Animated skill bars** — fire when the section enters the viewport
@@ -67,13 +68,16 @@ Portfolio/
 ## Design System
 
 ```css
-/* Core palette */
---bg: #080810 /* Deep space background */ --accent: #6c63ff
-    /* Purple — primary accent */ --accent-2: #00d4aa
-    /* Teal — secondary accent */ --text: #e8e8f0 /* Primary text */
-    --text-muted: #6b6b88 /* Muted / label text */ /* Fonts */
-    --font-display: "Syne" /* Headings, brand, numbers */ --font-body: "DM Sans"
-    /* Body copy, UI labels */;
+/* Colours */
+--bg: #080810;         /* page background */
+--accent: #6c63ff;     /* purple, primary accent */
+--accent-2: #00d4aa;   /* teal, secondary accent */
+--text: #e8e8f0;       /* main text */
+--text-muted: #6b6b88; /* muted text and labels */
+
+/* Fonts */
+--font-display: 'Syne', sans-serif;  /* headings, brand, numbers */
+--font-body: 'DM Sans', sans-serif;  /* body text, labels */
 ```
 
 To retheme the portfolio, update the CSS variables in `:root` inside `style.css`.
@@ -85,11 +89,12 @@ To retheme the portfolio, update the CSS variables in `:root` inside `style.css`
 | #   | Section     | Description                               |
 | --- | ----------- | ----------------------------------------- |
 | 01  | À propos    | Bio, key skills, stat counters            |
-| 02  | Formation   | Vertical timeline of academic history     |
-| 03  | Projets     | Project cards with hover overlay          |
-| 04  | Compétences | Animated skill bars grouped by category   |
-| 05  | Langues     | Language cards with dot-level indicators  |
-| 06  | Contact     | Floating label form + EmailJS integration |
+| 02  | Expériences | BI internships and tools used             |
+| 03  | Formation   | Vertical timeline of academic history     |
+| 04  | Projets     | Project cards with hover overlay          |
+| 05  | Compétences | Animated skill bars grouped by category   |
+| 06  | Langues     | Language cards with dot-level indicators  |
+| 07  | Contact     | Floating label form + EmailJS integration |
 
 ---
 
@@ -112,7 +117,7 @@ emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", templateParams);
 
 **Add a project** — Duplicate a `.project-card` block in `index.html` and update the image, tags, title, description, and GitHub link.
 
-**Update skills** — Edit the `data-width` attribute on `.skill-fill` elements (value = percentage, 0–100).
+**Update skills** — Edit the `data-width` attribute on `.skill-fill` elements (value = percentage, 0–100) and the percentage text shown next to it.
 
 **Change typed strings** — Edit the `strings` array in `main.js`:
 
@@ -123,24 +128,14 @@ new Typed('#typed-description', {
 });
 ```
 
-**Adjust colors** — All colors reference CSS variables, so a single edit in `:root` propagates everywhere.
-
----
-
-## Browser Support
-
-Chrome 90+, Firefox 88+, Safari 14+, Edge 90+
+**Adjust colors** — Edit the variables in `:root`. Some colours are set directly, such as the hero gradient, the scrolled navbar and the toast messages in `main.js`.
 
 ---
 
 ## Author
 
 **KACIMI Mohamed**
-M1 Système d'Information & Innovation Digitale — IAE Savoie Mont Blanc
+M2 Systèmes d'Information et Innovation Numérique (S2IN), en alternance — IAE Savoie Mont Blanc
 
 - [LinkedIn](https://www.linkedin.com/in/mohamed-kacimi/)
 - [GitHub](https://github.com/medkacimi)
-
----
-
-_Built from scratch with HTML, CSS & JavaScript — no frameworks needed._
